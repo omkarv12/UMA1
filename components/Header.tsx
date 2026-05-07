@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { useLanguage } from "@/context/LanguageContext"; // 👈 ADD
+ {/*import { useLanguage } from "@/context/LanguageContext";*/}
 
 
 
@@ -19,7 +19,7 @@ const navLinks = [
 ];
 
 export default function Header() {
-  const [language, setLanguage] = useState();
+  /*const [language, setLanguage] = useState();*/
   const [fontSize, setFontSize] = useState("A");
   const [menuOpen, setMenuOpen] = useState(false);
 
